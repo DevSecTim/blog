@@ -23,6 +23,7 @@ At heart I’m an engineer: hands-on, curious, and always building something new
 
 - **DevOps Certifications**
   - [HashiCorp Certified: Terraform Associate](https://www.credly.com/badges/1be091ab-64c3-457f-ad91-6df6e45f2daf)
+  - [AWS Certified Cloud Practitioner](https://www.credly.com/badges/d84707a3-ca7e-4223-94df-febd53f2d5ea)
   - [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-gb/users/tgjones/credentials/9535cfb2cd88f708)
   - [GitHub Actions](https://www.credly.com/badges/faa8d79f-5105-49ff-a633-e972c6ee1751)
 
