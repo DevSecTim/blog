@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Grok Bot Feels More Like Staff Than Another Chat Window"
 date: 2026-12-23
 cover:
